@@ -11,6 +11,8 @@
 
 Can a model read a full news article and write an Inshorts-style summary and headline for it? This repository builds a two-stage abstractive summarization pipeline on top of Google's PEGASUS. The pretrained `pegasus-large` condenses an article into a 2–3 sentence summary, and a version of the same model fine-tuned on ~98k Inshorts summary–headline pairs turns that summary into a one-line headline. The fine-tuned model is published on Hugging Face as [`kubershahi/pegasus-inshorts`](https://huggingface.co/kubershahi/pegasus-inshorts).
 
+**Result:** where pretrained PEGASUS copies the article's opening sentence, the fine-tuned model writes short Inshorts-style headlines; trained on 78,720 articles and released as [`pegasus-inshorts`](https://huggingface.co/kubershahi/pegasus-inshorts).
+
 ## Deliverables
 
 | Artifact | Description |
